@@ -1,0 +1,804 @@
+/* ==================================================
+RESET
+================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==================================================
+BODY
+================================================== */
+
+body{
+    background:#f7faff;
+
+    font-family:'Poppins', sans-serif;
+
+    color:#2f3e4e;
+}
+
+/* ==================================================
+LOSTFOUND HERO SECTION
+================================================== */
+
+.lostfound-hero-section{
+    max-width:1250px;
+
+    margin:38px auto 28px;
+
+    padding:55px 60px;
+
+    background:white;
+
+    border-radius:34px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:55px;
+
+    flex-wrap:wrap;
+
+    box-shadow:
+    0 6px 20px rgba(25,25,112,0.08);
+}
+
+/* ==================================================
+LEFT INFO
+================================================== */
+
+.lostfound-info{
+    flex:1;
+
+    min-width:320px;
+
+    max-width:560px;
+}
+
+.lostfound-info h1{
+    font-size:66px;
+
+    line-height:1.05;
+
+    font-weight:700;
+
+    color:#191970;
+
+    margin-bottom:14px;
+}
+
+.lostfound-info h2{
+    font-size:27px;
+
+    font-weight:600;
+
+    color:#191970;
+
+    margin-bottom:22px;
+}
+
+.lostfound-info p{
+    font-size:15px;
+
+    line-height:1.9;
+
+    color:#445b73;
+
+    margin-bottom:15px;
+
+    max-width:520px;
+}
+
+/* ==================================================
+BUTTON
+================================================== */
+
+.lostfound-button-section{
+    margin-top:28px;
+}
+
+.lostfound-btn{
+    display:inline-block;
+
+    padding:15px 34px;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #8ecae6,
+        #191970
+    );
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.lostfound-btn:hover{
+    transform:translateY(-3px);
+
+    color:white;
+
+    box-shadow:
+    0 8px 18px rgba(25,25,112,0.16);
+}
+
+/* ==================================================
+STATUS WRAPPER
+================================================== */
+
+.lostfound-status-wrapper{
+    display:flex;
+
+    gap:22px;
+
+    flex-wrap:wrap;
+}
+
+/* ==================================================
+STATUS BOX
+================================================== */
+
+.lostfound-status-box{
+    width:280px;
+}
+
+/* ==================================================
+IMAGE
+================================================== */
+
+.lostfound-image-placeholder{
+    width:100%;
+
+    height:210px;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:
+    0 5px 16px rgba(25,25,112,0.10);
+}
+
+.lostfound-image-placeholder img{
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.4s;
+}
+
+.lostfound-image-placeholder img:hover{
+    transform:scale(1.05);
+}
+
+/* ==================================================
+IMAGE LABEL
+================================================== */
+
+.lostfound-image-label{
+    margin-top:14px;
+
+    padding:13px;
+
+    border-radius:16px;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+        135deg,
+        #8ecae6,
+        #191970
+    );
+}
+
+/* ==================================================
+TOTAL INFO
+================================================== */
+
+.lostfound-total-info{
+    margin-top:14px;
+
+    background:#f8fbff;
+
+    border-radius:22px;
+
+    padding:24px;
+
+    text-align:center;
+
+    box-shadow:
+    0 4px 12px rgba(25,25,112,0.06);
+}
+
+.lostfound-total-info p:first-child{
+    color:#445b73;
+
+    font-size:15px;
+
+    margin-bottom:10px;
+}
+
+.lostfound-total-info p:last-child{
+    font-size:44px;
+
+    font-weight:700;
+
+    color:#191970;
+}
+
+/* ==================================================
+REPORT SECTION
+================================================== */
+
+.lostfound-report-section{
+    max-width:1250px;
+
+    margin:0 auto 50px;
+
+    background:white;
+
+    border-radius:34px;
+
+    padding:45px;
+
+    box-shadow:
+    0 6px 20px rgba(25,25,112,0.08);
+}
+
+/* ==================================================
+REPORT TITLE
+================================================== */
+
+.lostfound-report-section h2{
+    text-align:center;
+
+    color:#191970;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+}
+
+.lostfound-report-text{
+    text-align:center;
+
+    color:#445b73;
+
+    font-size:15px;
+
+    margin-bottom:38px;
+}
+
+/* ==================================================
+REPORT CONTAINER
+================================================== */
+
+.lostfound-report-container{
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:20px;
+}
+
+/* ==================================================
+REPORT CARD
+================================================== */
+
+.lostfound-report-card{
+    background:#ffffff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 4px 14px rgba(25,25,112,0.08);
+
+    transition:0.3s;
+}
+
+.lostfound-report-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 22px rgba(25,25,112,0.12);
+}
+
+/* ==================================================
+REPORT IMAGE
+================================================== */
+
+.lostfound-report-image{
+    width:100%;
+
+    height:180px;
+
+    overflow:hidden;
+}
+
+.lostfound-report-image img{
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.4s;
+}
+
+.lostfound-report-image img:hover{
+    transform:scale(1.05);
+}
+
+/* ==================================================
+REPORT CONTENT
+================================================== */
+
+.lostfound-report-content{
+    padding:18px;
+}
+
+.lostfound-report-content h3{
+    font-size:18px;
+
+    color:#191970;
+
+    margin-bottom:12px;
+
+    font-weight:700;
+
+    line-height:1.4;
+}
+
+.lostfound-report-content p{
+    font-size:13px;
+
+    color:#445b73;
+
+    line-height:1.7;
+
+    margin-bottom:8px;
+}
+
+/* ==================================================
+REPORT FORM PAGE
+================================================== */
+
+.lost-form-page{
+    padding:30px 18px 45px;
+}
+
+/* ==================================================
+FORM CONTAINER
+================================================== */
+
+.lost-form-container{
+    max-width:1050px;
+
+    margin:auto;
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:flex-start;
+
+    background:white;
+
+    border-radius:28px;
+
+    padding:30px;
+
+    box-shadow:
+    0 6px 18px rgba(25,25,112,0.08);
+
+    flex-wrap:wrap;
+}
+
+/* ==================================================
+FORM INFO
+================================================== */
+
+.lost-form-info{
+    flex:1;
+
+    min-width:300px;
+
+    max-width:420px;
+}
+
+.lost-form-info h1{
+    font-size:34px;
+
+    color:#191970;
+
+    margin-bottom:16px;
+
+    line-height:1.2;
+}
+
+.lost-form-info p{
+    font-size:14px;
+
+    line-height:1.8;
+
+    color:#445b73;
+
+    margin-bottom:12px;
+}
+
+.lost-form-info img{
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    margin-top:18px;
+}
+
+/* ==================================================
+FORM BOX
+================================================== */
+
+.lost-form-box{
+    flex:1;
+
+    min-width:320px;
+
+    max-width:480px;
+
+    background:#f8fbff;
+
+    border-radius:24px;
+
+    padding:26px;
+
+    border:1px solid #dcecff;
+}
+
+.lost-form-box h2{
+    text-align:center;
+
+    color:#191970;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+}
+
+/* ==================================================
+FORM LABEL
+================================================== */
+
+.lost-form-box label{
+    display:block;
+
+    margin-top:14px;
+
+    margin-bottom:6px;
+
+    color:#191970;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+/* ==================================================
+FORM INPUT
+================================================== */
+
+.lost-form-box input,
+.lost-form-box select,
+.lost-form-box textarea{
+    width:100%;
+
+    padding:11px 14px;
+
+    border-radius:14px;
+
+    border:1px solid #d6e4f0;
+
+    background:white;
+
+    outline:none;
+
+    font-size:14px;
+
+    font-family:'Poppins', sans-serif;
+
+    transition:0.3s;
+}
+
+.lost-form-box textarea{
+    min-height:110px;
+
+    resize:none;
+}
+
+.lost-form-box input:focus,
+.lost-form-box select:focus,
+.lost-form-box textarea:focus{
+    border-color:#8ecae6;
+
+    box-shadow:
+    0 0 0 4px rgba(142,202,230,0.16);
+}
+
+/* ==================================================
+BUTTON
+================================================== */
+
+.lost-form-box button{
+    width:100%;
+
+    margin-top:22px;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #8ecae6,
+        #191970
+    );
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.lost-form-box button:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 6px 16px rgba(25,25,112,0.16);
+}
+
+/* ==================================================
+TABLE SECTION
+================================================== */
+
+.report-table-section{
+    max-width:1250px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:40px;
+
+    box-shadow:
+    0 6px 20px rgba(25,25,112,0.08);
+}
+
+.report-table-section h2{
+    text-align:center;
+
+    color:#191970;
+
+    font-size:38px;
+
+    margin-bottom:10px;
+}
+
+/* ==================================================
+TABLE
+================================================== */
+
+.table-wrapper{
+    overflow-x:auto;
+}
+
+.report-table{
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+.report-table thead{
+    background:
+    linear-gradient(
+        135deg,
+        #8ecae6,
+        #191970
+    );
+
+    color:white;
+}
+
+.report-table th{
+    padding:18px;
+
+    font-size:14px;
+
+    text-align:center;
+}
+
+.report-table td{
+    padding:16px;
+
+    text-align:center;
+
+    border-bottom:1px solid #edf3fa;
+
+    font-size:14px;
+
+    color:#445b73;
+}
+
+/* ==================================================
+TABLE IMAGE
+================================================== */
+
+.table-pet-image{
+    width:90px;
+
+    height:90px;
+
+    border-radius:20px;
+
+    object-fit:cover;
+}
+
+/* ==================================================
+TABLE BUTTONS
+================================================== */
+
+.table-buttons{
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+}
+
+.browse-btn,
+.delete-table-btn{
+    padding:9px 16px;
+
+    border-radius:30px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.browse-btn{
+    background:
+    linear-gradient(
+        135deg,
+        #8ecae6,
+        #191970
+    );
+}
+
+.delete-table-btn{
+    background:
+    linear-gradient(
+        135deg,
+        #ff758f,
+        #d90429
+    );
+}
+
+.browse-btn:hover,
+.delete-table-btn:hover{
+    transform:translateY(-2px);
+
+    color:white;
+}
+
+/* ==================================================
+RESPONSIVE
+================================================== */
+
+@media(max-width:1200px){
+
+    .lostfound-report-container{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+@media(max-width:900px){
+
+    .lostfound-hero-section{
+        padding:35px;
+    }
+
+    .lostfound-info h1{
+        font-size:48px;
+    }
+
+    .lostfound-report-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .lost-form-container{
+        flex-direction:column;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .lostfound-hero-section{
+        padding:28px 22px;
+    }
+
+    .lostfound-info h1{
+        font-size:40px;
+    }
+
+    .lostfound-info h2{
+        font-size:22px;
+    }
+
+    .lostfound-report-container{
+        grid-template-columns:1fr;
+    }
+
+    .lostfound-status-wrapper{
+        justify-content:center;
+    }
+
+    .lostfound-status-box{
+        width:100%;
+    }
+
+    .report-table-section{
+        padding:25px 18px;
+    }
+
+}

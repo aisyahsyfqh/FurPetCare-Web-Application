@@ -1,0 +1,451 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Jun 2026, 3:21:45 pm
+    Author     : ASUS
+*/
+/* ================= BASIC RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    background-color: #f7faff;
+    color: #2f3e4e;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+/* ================= HERO SECTION ================= */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    padding: 60px 70px;
+
+    position: relative;
+    overflow: hidden;
+
+    background-color: #f7faff;
+}
+
+/* Background Overlay */
+.hero::before{
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-image: url('../images/shelter.jpeg');
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.12;
+
+    z-index: 0;
+}
+
+.hero-text,
+.hero-image{
+    position: relative;
+    z-index: 1;
+}
+
+/* ================= HERO TEXT ================= */
+.hero-text{
+    flex: 1;
+}
+
+.hero-text h2{
+    font-size: 42px;
+    font-weight: 700;
+
+    color: #191970;
+
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 15px;
+
+    color: #445b73;
+
+    margin-bottom: 30px;
+
+    text-align: justify;
+}
+
+/* ================= HERO BUTTON ================= */
+.browse-btn{
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+
+    color: #ffffff;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.browse-btn:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 18px rgba(25,25,112,0.35);
+}
+
+/* ================= HERO IMAGE ================= */
+.hero-image{
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img{
+    width: 90%;
+    max-width: 500px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 24px rgba(25,25,112,0.2);
+
+    transition: all 0.4s ease;
+}
+
+.hero-image img:hover{
+    transform: scale(1.05);
+}
+
+/* ================= PET LIST ================= */
+.pet-list{
+    margin: 50px;
+
+    padding: 50px;
+
+    background: linear-gradient(135deg, #ADD8E6, #dff6ff);
+
+    border-radius: 25px;
+
+    display: none;
+}
+
+.pet-list h2{
+    text-align: center;
+
+    color: #191970;
+
+    font-size: 36px;
+    font-weight: 700;
+
+    margin-bottom: 40px;
+}
+
+/* ================= PET CARDS ================= */
+.pet-cards{
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.pet-card{
+    width: 280px;
+
+    background-color: #ffffff;
+
+    border-radius: 22px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 14px rgba(25,25,112,0.15);
+
+    transition: all 0.3s ease;
+}
+
+.pet-card:hover{
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 24px rgba(25,25,112,0.25);
+}
+
+/* ================= PET IMAGE ================= */
+.pet-image{
+    margin-bottom: 18px;
+}
+
+.pet-image img{
+    width: 160px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #ADD8E6;
+
+    box-shadow: 0 4px 12px rgba(25,25,112,0.15);
+}
+
+/* ================= PET CONTENT ================= */
+.pet-card h3{
+    color: #191970;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.pet-card ul{
+    text-align: left;
+
+    list-style: disc;
+
+    padding: 18px 25px;
+
+    background-color: #f7faff;
+
+    border-radius: 15px;
+
+    border: 1px solid #ADD8E6;
+}
+
+.pet-card li{
+    margin-bottom: 8px;
+
+    color: #445b73;
+
+    font-size: 14px;
+}
+
+/* ================= ADOPTION SECTION ================= */
+.adoption-section{
+    display: flex;
+
+    gap: 40px;
+
+    padding: 60px;
+
+    flex-wrap: wrap;
+}
+
+/* ================= SHELTER SEARCH ================= */
+.shelter-search{
+    flex: 1;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-bar{
+    display: flex;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.search-bar input{
+    flex: 1;
+
+    padding: 12px 18px;
+
+    border-radius: 25px;
+
+    border: 1px solid #ADD8E6;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+/* ================= SEARCH BUTTON ================= */
+.search-shelter-btn{
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.search-shelter-btn:hover{
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 18px rgba(25,25,112,0.35);
+}
+
+/* ================= MAP ================= */
+.map{
+    width: 100%;
+
+    height: 350px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    border: 3px solid #ADD8E6;
+
+    box-shadow: 0 4px 14px rgba(25,25,112,0.15);
+}
+
+.map iframe{
+    width: 100%;
+    height: 100%;
+
+    border: none;
+}
+
+/* ================= ADOPTION FORM ================= */
+.adoption-form{
+    flex: 1;
+
+    background: linear-gradient(135deg, #ADD8E6, #e8f9ff);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 4px 14px rgba(25,25,112,0.15);
+}
+
+.adoption-form h3{
+    color: #191970;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.adoption-form input{
+    width: 100%;
+
+    padding: 14px 18px;
+
+    margin-bottom: 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid #191970;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+/* ================= FORM BUTTON ================= */
+.adoption-form button{
+    width: 100%;
+
+    background: linear-gradient(135deg, #ADD8E6, #191970);
+
+    color: #ffffff;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 25px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.adoption-form button:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 18px rgba(25,25,112,0.35);
+}
+
+/* ================= SUCCESS MESSAGE ================= */
+.success-message{
+    margin-top: 18px;
+
+    text-align: center;
+
+    color: #191970;
+
+    font-weight: 700;
+
+    display: none;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px){
+
+    .hero{
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 50px 30px;
+    }
+
+    .hero-text p{
+        text-align: center;
+    }
+
+    .adoption-section{
+        flex-direction: column;
+
+        padding: 40px 25px;
+    }
+
+    .search-bar{
+        flex-direction: column;
+    }
+
+    .pet-list{
+        margin: 20px;
+        padding: 30px;
+    }
+
+}
+
+.table-pet-image{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:15px;
+    border:4px solid #ADD8E6;
+}
+
